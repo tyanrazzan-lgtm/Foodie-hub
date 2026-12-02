@@ -1,0 +1,38 @@
+{
+  "name": "foodie-hub-backend",
+  "version": "1.0.0",
+  "description": "Backend REST API untuk Foodie-Hub - Uji Level Kompetensi Keahlian RPL SMK Taruna Bhakti 2026/2027",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js",
+    "db:init": "node database/migrate.js",
+    "test": "node test/unit.test.js",
+    "test:integration": "node test/api.test.js"
+  },
+  "keywords": [
+    "foodie-hub",
+    "express",
+    "mysql",
+    "cloudinary",
+    "rest-api",
+    "smk-taruna-bhakti"
+  ],
+  "author": "SMK Taruna Bhakti RPL",
+  "license": "ISC",
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cloudinary": "^2.5.1",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "express-validator": "^7.2.1",
+    "jsonwebtoken": "^9.0.2",
+    "multer": "^1.4.5-lts.1",
+    "mysql2": "^3.12.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.9"
+  }
+}
